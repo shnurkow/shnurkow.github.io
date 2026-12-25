@@ -233,6 +233,36 @@ h1{font-size:clamp(38px,4.3vw,54px)}
     <article class="case flip">
       <div class="media">
         <div class="screen rf">
+          <div class="bar"><i></i><i></i><i></i><span>ИИ-конвейер взыскания · 1:18</span></div>
+          <div class="vid">
+            <video src="media/zhkh.mp4" poster="media/zhkh.jpg" preload="none" playsinline></video>
+            <button class="play" aria-label="Смотреть ролик «ИИ-конвейер взыскания»"></button>
+          </div>
+        </div>
+        <div class="sk" data-k="zhkh" aria-hidden="true"><canvas></canvas></div>
+      </div>
+      <div class="note rf">
+        <p class="who">управляющая компания в сфере жилой недвижимости</p>
+        <h3>ИИ-конвейер взыскания долгов ЖКХ</h3>
+        <p class="lead">Тысячи жильцов не платили за ЖКХ, средний долг — 30 тыс. ₽. Суд шёл долго, стоил дорого и не гарантировал результата, поэтому долг чаще всего уходил в убытки. А если юристы брались за дело, их ждала долгая однотипная работа с документами. Теперь эту работу делает система ИИ-агентов: она ведёт дело <span class="hl">от выгрузки из 1С до денег на счёте компании</span>.</p>
+        <div class="figs">
+          <div><b>30+</b><span>ИИ-агентов в системе</span></div>
+          <div><b>65%</b><span>дел заканчиваются успехом, раньше было 7–&#8288;11%</span></div>
+        </div>
+        <ol class="steps">
+          <li><span>выгрузка из 1С</span></li>
+          <li><span>сбор документов</span></li>
+          <li><span>анонимизация данных</span></li>
+          <li><span>суд</span></li>
+          <li><span>деньги на счёте</span></li>
+        </ol>
+        <p class="stack"><b>Итог:</b> такие долги из пассивов стали активами компании.</p>
+      </div>
+    </article>
+
+    <article class="case">
+      <div class="media">
+        <div class="screen rf">
           <div class="bar"><i></i><i></i><i></i><span>Telegram-бот компании · 0:37</span></div>
           <div class="vid">
             <video src="media/bot.mp4" poster="media/bot.jpg" preload="none" playsinline></video>
@@ -253,7 +283,7 @@ h1{font-size:clamp(38px,4.3vw,54px)}
       </div>
     </article>
 
-    <article class="case">
+    <article class="case flip">
       <div class="media">
         <div class="screen rf">
           <div class="bar"><i></i><i></i><i></i><span>Обмер → чистовой план · 0:50</span></div>
@@ -280,7 +310,7 @@ h1{font-size:clamp(38px,4.3vw,54px)}
       </div>
     </article>
 
-    <article class="case flip">
+    <article class="case">
       <div class="media">
         <div class="screen rf">
           <div class="bar"><i></i><i></i><i></i><span>Справочник нотариуса · 0:34</span></div>
@@ -305,7 +335,7 @@ h1{font-size:clamp(38px,4.3vw,54px)}
       </div>
     </article>
 
-    <article class="case">
+    <article class="case flip">
       <div class="media">
         <div class="screen rf">
           <div class="bar"><i></i><i></i><i></i><span>Монтажная студия · 0:34</span></div>
@@ -487,6 +517,36 @@ const PARTS={
     box(808,626,114,15,{fill:'rgba(237,169,58,.75)',w:1.1});ln(816,656,912,656,1.6,CH2,1);
     ln(806,676,924,676,1.4,GR,1);ln(806,676,856,676,3,CH,1);
     tx('Reels · Shorts · TikTok',865,734,{a:'center',f:'25px '+HAND});
+  }},
+  /* ЖКХ: долг → агенты → суд → деньги на счёте */
+  zhkh:{b:[15,44,715,262],d({c,ln,pl,box,el,tx,arrow,rows,sheet,tag,guy}){
+    sheet(30,56,150,196,-.05,w=>{
+      tx('ЖКХ',16,30,{f:'700 18px '+SERIF});
+      rows(16,48,w-32,5,15);
+      tx('долг',16,140,{f:'24px '+HAND});
+      tx('30 000 ₽',16,172,{f:'700 22px '+SERIF,col:RED});
+    });
+    tx('тысячи должников',105,290,{a:'center',f:'24px '+HAND});
+    arrow(190,150,232,150,-6);
+    [265,340,415].forEach(x=>guy(x,96));
+    box(245,156,190,20,{hat:7,w:1.7});
+    el(245,166,10,10,{fill:FILL});el(435,166,10,10,{fill:FILL});
+    tx('30+ ИИ-агентов',340,212,{a:'center',f:'25px '+HAND});
+    tx('1С → документы → анонимизация',340,240,{a:'center',f:'20px '+HAND,col:CH2});
+    arrow(450,150,482,150,-5);
+    pl([[490,110],[545,80],[600,110]],1.8,CH,true);
+    box(490,110,110,10,{fill:FILL,w:1.5});
+    for(const x of[504,526,548,570,592])ln(x-2,124,x-2,176,1.6);
+    box(484,178,122,10,{fill:FILL,w:1.5});
+    tx('суд',545,215,{a:'center',f:'25px '+HAND});
+    arrow(614,150,648,150,-5);
+    box(655,112,60,74,{fill:FILL,w:1.7});
+    tx('₽',685,164,{a:'center',f:'700 44px '+SERIF,col:AMB});
+    tx('на счёте',685,215,{a:'center',f:'24px '+HAND});
+    tx('7–11%',330,292,{a:'center',f:'30px '+HAND,col:CH2});
+    ln(296,284,364,284,2,RED,1);
+    arrow(378,284,428,284,-6);
+    tag('65% дел — успешно',545,284,-.04);
   }}
 };
 function drawSk(el){const cv=el.firstElementChild,w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;const d=Math.min(window.devicePixelRatio||1,2);cv.width=Math.round(w*d);cv.height=Math.round(h*d);const c=cv.getContext('2d'),P=PARTS[el.dataset.k],[bx,by,bw,bh]=P.b,pad=8,s=Math.min((w-2*pad)/bw,(h-2*pad)/bh,1),ox=(w-bw*s)/2-bx*s,oy=(h-bh*s)/2-by*s;c.setTransform(d*s,0,0,d*s,d*ox,d*oy);sd=11;P.d(kit(c))}
